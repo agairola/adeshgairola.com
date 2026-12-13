@@ -1,7 +1,7 @@
 export type BackgroundRow = { period: string; role: string; org: string };
 
 export const background: BackgroundRow[] = [
-	{ period: 'Dec 2025 – present', role: 'Founder & CEO', org: 'raxIT Labs' },
+	{ period: 'Dec 2025 – present', role: 'Founder', org: 'raxIT Labs' },
 	{ period: 'Apr 2023 – Dec 2025', role: 'Senior Security Consultant', org: 'AWS' },
 	{
 		period: 'Sep 2017 – Apr 2023',
@@ -34,4 +34,4 @@ export const credentials = {
 };
 
 export const bioIntro =
-	'Founder of raxIT Labs. Built and led AWS\'s ANZ AI Security Consulting practice across 150+ enterprise engagements spanning financial services, government, resources, telecom, and professional services. Co-authored the reference threat model now in AWS Threat Composer; project-led Proactive Controls in AWS Control Tower. Third time building a technical organisation at scale: APAC team at Cisco, the AWS APJ AI Security specialist team, raxIT Labs today. 15+ years across network, cloud, and security. Sydney.';
+	'Founder of raxIT Labs. Built and led AWS\'s ANZ AI Security Consulting practice across 150+ enterprise engagements spanning financial services, government, resources, telecom, and professional services. Co-authored the reference threat model now in AWS Threat Composer; project-led Proactive Controls in AWS Control Tower. Third time building a technical organisation at scale: APAC team at Cisco, the AWS APJ AI Security specialist team, raxIT Labs today. 17 years across network, cloud, and security. Sydney.';

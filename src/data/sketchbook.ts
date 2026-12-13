@@ -29,13 +29,13 @@ export const sections: Section[] = [
 		path: '/',
 		title: 'Adesh Gairola',
 		description:
-			'Adesh Gairola builds security for AI, and uses AI to build security. Founder and CEO of raxIT Labs, Sydney.',
+			'Adesh Gairola builds security for AI, and uses AI to build security. Founder of raxIT Labs, Sydney.',
 		drawing: 'desk',
 		lines: [
 			"hi, i'm adesh.",
 			'i build security for AI, and i use AI to build security.',
 			"i built AWS's ANZ AI security practice and co-wrote its threat model for AI apps.",
-			'founder and CEO of raxIT Labs, in sydney.',
+			'founder of raxIT Labs, in sydney.',
 		],
 	},
 	{
@@ -120,9 +120,9 @@ export const sections: Section[] = [
 		label: 'about',
 		title: 'About',
 		description:
-			'15 years in security: networks first, then cloud, now AI. Career, credentials and how to get in touch.',
+			'17 years in security: networks first, then cloud, now AI. Career, credentials and how to get in touch.',
 		drawing: 'ribbon',
-		lines: ['15 years in security. networks first, then cloud, now AI.'],
+		lines: ['17 years in security. networks first, then cloud, now AI.'],
 		quote: { text: homeTestimonial.quote, role: homeTestimonial.role },
 	},
 ];

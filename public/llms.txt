@@ -1,6 +1,6 @@
 # Adesh Gairola
 
-> Founder of raxIT Labs. AI security company working two directions, with one as primary: security for AI (governance, threat modeling, runtime guardrails for AI products) as the main focus, and AI for security (using AI to automate threat modeling, detection, and compliance work) as the unusual sideline. Open-source releases alongside the platform (model-scanner, GrayZoneBench, mcp-oauth-sample, DirePhish). Sydney, Australia. 15+ years putting security between systems that move fast and things that can't break. Network → Cloud → AI. Ex-AWS Security. Tagline: "Security is a habit, not a project."
+> Founder of raxIT Labs. AI security company working two directions, with one as primary: security for AI (governance, threat modeling, runtime guardrails for AI products) as the main focus, and AI for security (using AI to automate threat modeling, detection, and compliance work) as the unusual sideline. Open-source releases alongside the platform (model-scanner, GrayZoneBench, mcp-oauth-sample, DirePhish). Sydney, Australia. 17 years putting security between systems that move fast and things that can't break. Network → Cloud → AI. Ex-AWS Security. Tagline: "Security is a habit, not a project."
 
 ## Site map
 
@@ -15,7 +15,7 @@
 
 ## What I do
 
-- Founder & CEO, raxIT Labs. Security for AI as the primary work (governance, threat modeling, runtime guardrails for AI products); AI for security as the unusual sideline (using AI to automate threat modeling, detection, and compliance work). Independent labs releasing open-source security tooling alongside the platform.
+- Founder, raxIT Labs. Security for AI as the primary work (governance, threat modeling, runtime guardrails for AI products); AI for security as the unusual sideline (using AI to automate threat modeling, detection, and compliance work). Independent labs releasing open-source security tooling alongside the platform.
 - Speaker, AI Engineer Melbourne 2026. Talk: "Kill the God Agent" (autonomous-agent threat modeling), June 3–4
 - OWASP LLM Top 10 contributor
 
@@ -51,7 +51,7 @@ Curated highlights pointing to canonical sources. Three things worth your time r
 
 ## Background
 
-- Dec 2025 – present: Founder & CEO, raxIT Labs
+- Dec 2025 – present: Founder, raxIT Labs
 - Apr 2023 – Dec 2025: Senior Security Consultant, AWS
 - Sep 2017 – Apr 2023: Security Consultant / Cloud Architect / Cloud Security Engineer, AWS
 - Jun 2012 – Aug 2017: SME / Security Customer Support Engineer, Cisco
